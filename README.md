@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Abhishek gourshetty<br>completed my graduation in electronics & communication engineering <br>currrnetly i am working on many skills <br>skills : sql,advance excel,power bi,python with libraries like pandas,numpy and data visulization like matplotlib<br>i have work on  mysql,postgresql,bigquery
+I am Abhishek Gourshetty<br>Completed my Graduation in Electronics & Communication Engineering <br>Currrnetly i am working on many skills <br>skills : sql,advance excel,power bi,python with libraries like pandas,numpy and data visulization like matplotlib<br>i have work on  mysql,postgresql,bigquery
 
 
 ## 🌐 Socials:
